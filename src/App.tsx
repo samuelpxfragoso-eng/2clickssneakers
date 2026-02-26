@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
-import { MessageCircle, Star, ShieldCheck, Zap, MapPin, Instagram, ChevronRight, CheckCircle2, Clock, Droplets, Sparkles, ChevronDown, Volume2, VolumeX } from "lucide-react";
+import { MessageCircle, Star, ShieldCheck, Zap, MapPin, Instagram, ChevronRight, CheckCircle2, Clock, Droplets, Sparkles, ChevronDown, Volume2, VolumeX, ClipboardList, Shirt, Wind, Gift, ExternalLink, Coins } from "lucide-react";
 
 // --- Components ---
 
@@ -335,7 +335,7 @@ const Technology = () => {
                 playsInline 
                 className="w-full h-full object-cover"
               >
-                <source src="https://ophugihxmlphgcryuode.supabase.co/storage/v1/object/sign/inova7/maq%20sneakers.mp4?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82NjhkNTkyYi05MDM0LTRjNjgtYmI3Ny03YzYzYTA2NTM0OTAiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbm92YTcvbWFxIHNuZWFrZXJzLm1wNCIsImlhdCI6MTc3MjExMzc0MSwiZXhwIjoxODAzNjQ5NzQxfQ.VOA9TO89wegegP2mlxElycbtPwhURgPnC5be8gi2-jw" type="video/mp4" />
+                <source src="https://ophugihxmlphgcryuode.supabase.co/storage/v1/object/sign/inova7/2c%20sem%20bom%20dia.mp4?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82NjhkNTkyYi05MDM0LTRjNjgtYmI3Ny03YzYzYTA2NTM0OTAiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbm92YTcvMmMgc2VtIGJvbSBkaWEubXA0IiwiaWF0IjoxNzcyMTE4MjkwLCJleHAiOjE4MDM2NTQyOTB9.WG3xKLpCWskrIntAo8zQ3fgBeRGOgsPmL8tdEgO4Nq4" type="video/mp4" />
               </video>
               <div className="absolute inset-0 bg-brand-blue/5 pointer-events-none" />
             </div>
@@ -605,8 +605,8 @@ const FAQ = () => {
   const [openIdx, setOpenIdx] = useState<number | null>(null);
 
   const faqs = [
-    { q: "Quanto tempo demora o processo de limpeza?", a: "Nosso prazo médio é de 5 a 10 dias úteis, dependendo do estado do calçado e do serviço contratado (limpeza, restauração ou customização)." },
-    { q: "Como funciona o sistema de armários inteligentes?", a: "É super prático! Você vai até uma de nossas unidades, escolhe um armário disponível, coloca seu par, tranca a porta e deposita a chave no local indicado. Nós cuidamos de tudo e te avisamos quando estiver pronto." },
+    { q: "Quanto tempo demora o processo de limpeza?", a: "Dependendo da demanda e do serviço contratado." },
+    { q: "Como funciona o sistema de armários inteligentes?", a: "É super prático! Você vai até uma de nossas unidades, escolhe um armário disponível, coloca seu par, tranca a porta e deposita a chave no local indicado. Entre em contato pelo WhatsApp informando o número da porta que está utilizando. Nós cuidamos de tudo e te avisamos quando estiver pronto." },
     { q: "Vocês limpam qualquer tipo de material?", a: "Sim! Somos especialistas em diversos materiais: couro, camurça, knit, mesh, tecidos especiais e até materiais sintéticos delicados." },
     { q: "A limpeza remove 100% das manchas?", a: "Buscamos sempre o melhor resultado possível. No entanto, manchas muito antigas ou que já reagiram quimicamente com o material podem não sair totalmente, mas garantimos uma melhora significativa." },
     { q: "O que é o processo de 'Unyellowing'?", a: "É o nosso tratamento químico especializado para branquear solados que ficaram amarelados devido à oxidação natural do tempo." },
@@ -614,7 +614,7 @@ const FAQ = () => {
     { q: "Como é feita a higienização interna?", a: "Utilizamos produtos bactericidas de alta performance e finalizamos com esterilização UV, eliminando 99,9% de fungos e bactérias causadores de odores." },
     { q: "Qual o valor da limpeza básica?", a: "Nosso plano Street Clean começa em apenas R$ 39,90. Temos diversos planos para atender desde uma limpeza rápida até restaurações completas." },
     { q: "Posso enviar fotos antes de levar o tênis?", a: "Com certeza! Você pode nos enviar fotos pelo WhatsApp para um pré-orçamento rápido e tirar todas as suas dúvidas antes de deixar o par." },
-    { q: "Onde ficam as unidades da 2 Clicks?", a: "Estamos localizados em Mogi das Cruzes, com unidades no Mogi Moderno e na Vila Oliveira, dentro das lavanderias 2 Clicks." }
+    { q: "Onde ficam as unidades da 2 Clicks?", a: "Estamos localizados em Mogi das Cruzes, com unidades no Mogi Moderno e no Alto do Ipiranga, dentro das lavanderias 2 Clicks." }
   ];
 
   return (
@@ -668,6 +668,7 @@ const HowItWorks = () => {
   const steps = [
     { icon: <MapPin />, title: "Deixe seu tênis na loja", desc: "Escolha um armário disponível, coloque o tênis, tranca a porta e deposite a chave no compartimento indicado." },
     { icon: <MessageCircle />, title: "Informe o armário", desc: "Entre em contato pelo WhatsApp e avise o número do armário onde deixou seu tênis." },
+    { icon: <ClipboardList />, title: "Realize o cadastro", desc: "Acesse o link enviado e preencha seus dados para agilizar o seu cadastro." },
     { icon: <Sparkles />, title: "Triagem e Contato", desc: "Faremos a triagem técnica e entraremos em contato para confirmar o serviço e valor final." },
     { icon: <CheckCircle2 />, title: "Pronto para retirada", desc: "Seu tênis será tratado e avisaremos assim que estiver pronto. Prazo médio de 5 a 10 dias úteis." },
   ];
@@ -680,23 +681,26 @@ const HowItWorks = () => {
           <p className="text-brand-dark/60 text-lg max-w-2xl mx-auto">Prático, seguro e sem burocracia através do nosso sistema de armários.</p>
         </div>
         
-        <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+        <div className="flex flex-col lg:flex-row items-start gap-12 lg:gap-16">
           {/* Left: Steps */}
-          <div className="lg:w-1/2 grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-12">
+          <div className="lg:w-2/5 grid grid-cols-1 gap-6">
             {steps.map((step, idx) => (
-              <div key={idx} className="bg-gray-50 p-8 rounded-[2rem] border border-gray-100 hover:shadow-xl hover:shadow-blue-500/5 transition-all group">
-                <div className="w-16 h-16 bg-brand-blue/10 rounded-2xl flex items-center justify-center mb-6 text-brand-blue border border-brand-blue/20 group-hover:bg-brand-blue group-hover:text-white transition-colors">
+              <div key={idx} className="bg-gray-50 p-6 rounded-[2rem] border border-gray-100 hover:shadow-xl hover:shadow-blue-500/5 transition-all group flex items-center gap-6">
+                <div className="w-14 h-14 shrink-0 bg-brand-blue/10 rounded-2xl flex items-center justify-center text-brand-blue border border-brand-blue/20 group-hover:bg-brand-blue group-hover:text-white transition-colors">
                   {step.icon}
                 </div>
-                <h4 className="text-xl font-bold mb-3 text-brand-dark">{step.title}</h4>
-                <p className="text-brand-dark/60 text-sm leading-relaxed">{step.desc}</p>
+                <div>
+                  <h4 className="text-lg font-bold text-brand-dark">{step.title}</h4>
+                  <p className="text-brand-dark/60 text-sm leading-relaxed">{step.desc}</p>
+                </div>
               </div>
             ))}
           </div>
 
-          {/* Right: Video with Sound Toggle */}
-          <div className="lg:w-1/2 w-full flex justify-center lg:justify-end">
-            <div className="relative rounded-[3rem] overflow-hidden shadow-2xl border-8 border-gray-50 drop-shadow-2xl aspect-[9/16] max-w-[320px] w-full group">
+          {/* Right: Two Videos Side-by-Side */}
+          <div className="lg:w-3/5 w-full grid grid-cols-2 gap-4 md:gap-8">
+            {/* Video 1 */}
+            <div className="relative rounded-[2rem] md:rounded-[3rem] overflow-hidden shadow-2xl border-4 md:border-8 border-gray-50 drop-shadow-2xl aspect-[9/16] w-full group">
               <video 
                 autoPlay 
                 loop 
@@ -707,15 +711,29 @@ const HowItWorks = () => {
                 <source src="https://ophugihxmlphgcryuode.supabase.co/storage/v1/object/sign/inova7/2c%20video.mp4?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82NjhkNTkyYi05MDM0LTRjNjgtYmI3Ny03YzYzYTA2NTM0OTAiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbm92YTcvMmMgdmlkZW8ubXA0IiwiaWF0IjoxNzcyMTE0MTM5LCJleHAiOjE4MDM2NTAxMzl9.Mqy0p67annGnQEaJT2froM797b6BmAGslX3xbCHoaH4" type="video/mp4" />
               </video>
               
-              {/* Sound Toggle Button */}
+              {/* Sound Toggle Button (Shared or individual? Let's keep it shared for simplicity but placed on the first video) */}
               <button 
                 onClick={() => setIsMuted(!isMuted)}
-                className="absolute bottom-6 right-6 bg-brand-dark/50 backdrop-blur-md p-3 rounded-full text-white hover:bg-brand-blue transition-colors z-20"
+                className="absolute bottom-4 right-4 md:bottom-6 md:right-6 bg-brand-dark/50 backdrop-blur-md p-2 md:p-3 rounded-full text-white hover:bg-brand-blue transition-colors z-20"
                 title={isMuted ? "Ativar som" : "Desativar som"}
               >
-                {isMuted ? <VolumeX size={20} /> : <Volume2 size={20} />}
+                {isMuted ? <VolumeX size={18} /> : <Volume2 size={18} />}
               </button>
 
+              <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/20 to-transparent pointer-events-none" />
+            </div>
+
+            {/* Video 2: Maquina Limpando */}
+            <div className="relative rounded-[2rem] md:rounded-[3rem] overflow-hidden shadow-2xl border-4 md:border-8 border-gray-50 drop-shadow-2xl aspect-[9/16] w-full group">
+              <video 
+                autoPlay 
+                loop 
+                muted={isMuted}
+                playsInline 
+                className="w-full h-full object-cover"
+              >
+                <source src="https://ophugihxmlphgcryuode.supabase.co/storage/v1/object/sign/inova7/2c%20maquina%20limpando.mp4?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82NjhkNTkyYi05MDM0LTRjNjgtYmI3Ny03YzYzYTA2NTM0OTAiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbm92YTcvMmMgbWFxdWluYSBsaW1wYW5kby5tcDQiLCJpYXQiOjE3NzIxMTkxMjMsImV4cCI6MTgwMzY1NTEyM30.Gx8nS5eSqK7ghhEqQ-dyCzDFg4jjUNf1KrmK5SEvODU" type="video/mp4" />
+              </video>
               <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/20 to-transparent pointer-events-none" />
             </div>
           </div>
@@ -744,10 +762,13 @@ const About = () => (
               A <strong className="text-brand-dark">2 Clicks Sneakers</strong> é uma lavanderia especializada em limpeza e restauração de sneakers, criada para quem entende que um bom par merece mais do que uma simples lavagem.
             </p>
             <p>
-              Unimos técnica, produtos profissionais e um processo totalmente manual para tratar cada tênis de forma única, respeitando materiais como couro, camurça, knit e tecidos especiais.
+              Unimos tecnologia de maquinário profissional, produtos específicos e um protocolo técnico cuidadosamente aplicado para tratar cada tênis com segurança e precisão, respeitando materiais como couro, camurça, knit e tecidos especiais.
             </p>
             <p>
-              Nosso objetivo vai além da estética: buscamos recuperar, preservar e prolongar a vida útil de cada par, entregando um resultado visível no antes e depois.
+              Nosso processo combina higienização controlada, esterilização UV e finalização manual detalhada, garantindo não apenas resultado estético, mas preservação real da estrutura e da durabilidade do seu par.
+            </p>
+            <p>
+              Mais do que limpar, nosso objetivo é recuperar, proteger e prolongar a vida útil de cada sneaker, entregando resultado visível e cuidado técnico em cada etapa.
             </p>
           </div>
 
@@ -849,6 +870,139 @@ const Units = () => {
   );
 };
 
+const LaundrySection = () => (
+  <section className="py-24 bg-brand-dark text-white relative overflow-hidden">
+    {/* Decorative elements */}
+    <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-brand-blue/10 blur-[120px] rounded-full -mr-64 -mt-64" />
+    
+    <div className="container mx-auto px-6 relative z-10">
+      <div className="flex flex-col lg:flex-row items-center gap-16">
+        {/* Left: Video */}
+        <div className="lg:w-1/2 w-full">
+          <div className="relative rounded-[3rem] overflow-hidden shadow-2xl border-8 border-white/10 aspect-[9/16] max-w-[360px] mx-auto lg:mx-0">
+            <video 
+              autoPlay 
+              loop 
+              muted 
+              playsInline 
+              className="w-full h-full object-cover"
+            >
+              <source src="https://ophugihxmlphgcryuode.supabase.co/storage/v1/object/sign/inova7/2c%20lav%20hero%20video.mp4?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82NjhkNTkyYi05MDM0LTRjNjgtYmI3Ny03YzYzYTA2NTM0OTAiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbm92YTcvMmMgbGF2IGhlcm8gdmlkZW8ubXA0IiwiaWF0IjoxNzcyMTI3MzkxLCJleHAiOjE4MDM2NjMzOTF9.8_c0PCaxrdV6Lj9lO_mdJ1VbykiBn5yXAUhpPWczZOY" type="video/mp4" />
+            </video>
+            <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/40 to-transparent" />
+          </div>
+        </div>
+
+        {/* Right: Content */}
+        <div className="lg:w-1/2">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-blue/20 text-brand-blue border border-brand-blue/30 mb-6">
+            <Shirt size={16} />
+            <span className="text-xs font-bold uppercase tracking-widest">Lavanderia 2 Clicks</span>
+          </div>
+          
+          <h2 className="text-4xl md:text-6xl font-display font-bold mb-8 leading-tight">
+            Cuidado profissional para suas <span className="text-brand-blue">roupas e tecidos</span>
+          </h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+            <div className="space-y-4">
+              <div className="flex items-start gap-4">
+                <div className="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center text-brand-blue shrink-0 border border-white/10">
+                  <Zap size={20} />
+                </div>
+                <div>
+                  <h4 className="font-bold text-lg">Self-Service Profissional</h4>
+                  <p className="text-white/60 text-sm">Autoatendimento com tecnologia industrial de ponta.</p>
+                </div>
+              </div>
+              <div className="flex items-start gap-4">
+                <div className="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center text-brand-blue shrink-0 border border-white/10">
+                  <Droplets size={20} />
+                </div>
+                <div>
+                  <h4 className="font-bold text-lg">Produtos Inclusos</h4>
+                  <p className="text-white/60 text-sm">Sabão e amaciante dosados automaticamente.</p>
+                </div>
+              </div>
+              <div className="flex items-start gap-4">
+                <div className="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center text-brand-blue shrink-0 border border-white/10">
+                  <Wind size={20} />
+                </div>
+                <div>
+                  <h4 className="font-bold text-lg">Esterilização UV</h4>
+                  <p className="text-white/60 text-sm">Elimina 99,9% de fungos, ácaros e bactérias.</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="space-y-4">
+              <div className="flex items-start gap-4">
+                <div className="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center text-brand-blue shrink-0 border border-white/10">
+                  <CheckCircle2 size={20} />
+                </div>
+                <div>
+                  <h4 className="font-bold text-lg">Maior Cesto da Região</h4>
+                  <p className="text-white/60 text-sm">Máquinas de alta capacidade para grandes volumes.</p>
+                </div>
+              </div>
+              <div className="flex items-start gap-4">
+                <div className="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center text-brand-blue shrink-0 border border-white/10">
+                  <Clock size={20} />
+                </div>
+                <div>
+                  <h4 className="font-bold text-lg">Aberto 24 Horas</h4>
+                  <p className="text-white/60 text-sm">Disponível todos os dias da semana para você.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Pricing & Advantages */}
+          <div className="bg-white/5 border border-white/10 rounded-3xl p-8 mb-10">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div>
+                <h5 className="text-brand-blue font-bold uppercase tracking-widest text-xs mb-4">💰 Ciclos e Preços</h5>
+                <div className="space-y-3">
+                  <div className="flex justify-between items-center border-b border-white/5 pb-2">
+                    <span className="text-sm">Um Sexto (Dia a dia)</span>
+                    <span className="font-bold">R$ 16,00</span>
+                  </div>
+                  <div className="flex justify-between items-center">
+                    <span className="text-sm">Dois Sextos (Edredons)</span>
+                    <span className="font-bold">R$ 34,00</span>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <h5 className="text-brand-blue font-bold uppercase tracking-widest text-xs mb-4">🎁 Vantagens Exclusivas</h5>
+                <div className="space-y-3">
+                  <div className="flex items-center gap-2">
+                    <Coins size={14} className="text-brand-blue" />
+                    <span className="text-sm text-white/80">10% de Cashback em cada ciclo</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <Gift size={14} className="text-brand-blue" />
+                    <span className="text-sm text-white/80">Ciclo Grátis no mês do seu aniversário</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <a 
+            href="https://lavanderia2clicks.com.br" 
+            target="_blank"
+            className="inline-flex items-center gap-3 bg-brand-blue hover:bg-brand-blue/90 text-white px-8 py-4 rounded-2xl font-bold transition-all transform hover:scale-105 shadow-lg shadow-brand-blue/20"
+          >
+            Visitar site da Lavanderia
+            <ExternalLink size={20} />
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+);
+
 const Footer = () => (
   <footer className="py-12 border-t border-white/5">
     <div className="container mx-auto px-6">
@@ -895,6 +1049,7 @@ export default function App() {
       <Customization />
       <FAQ />
       <Units />
+      <LaundrySection />
       <Footer />
       <WhatsAppButton />
     </div>
