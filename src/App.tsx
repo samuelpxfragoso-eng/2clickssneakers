@@ -6,7 +6,7 @@ import { MessageCircle, Star, ShieldCheck, Zap, MapPin, Instagram, ChevronRight,
 
 const WhatsAppButton = () => (
   <motion.a
-    href="https://wa.me/5511999999999?text=Olá! Vim pelo site da 2 Clicks Sneakers 👟 Quero enviar fotos para avaliação do meu tênis."
+    href="https://wa.me/5511999999999?text=Olá! Vim pelo site da 2 CLICKS SNEAKERS 👟 Quero enviar fotos para avaliação do meu tênis."
     target="_blank"
     rel="noopener noreferrer"
     className="fixed bottom-6 right-6 z-50 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 transition-colors glow-blue"
@@ -46,13 +46,18 @@ const SectionTitle = ({ title, subtitle }: { title: string; subtitle?: string })
 const Navbar = () => (
   <nav className="absolute top-0 left-0 w-full z-50 py-6 px-6 md:px-12 flex items-center justify-between">
     <div className="flex items-center gap-2">
-      <div className="w-10 h-10 bg-brand-blue rounded-full flex items-center justify-center text-white font-black text-xl">2C</div>
-      <span className="text-brand-dark font-accent font-bold text-xl hidden md:block">2 Clicks Sneakers</span>
+      <img 
+        src="https://ophugihxmlphgcryuode.supabase.co/storage/v1/object/sign/inova7/Captura%20de%20tela%202026-03-01%20125938.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82NjhkNTkyYi05MDM0LTRjNjgtYmI3Ny03YzYzYTA2NTM0OTAiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJpbm92YTcvQ2FwdHVyYSBkZSB0ZWxhIDIwMjYtMDMtMDEgMTI1OTM4LnBuZyIsImlhdCI6MTc3MjM4NDEwMywiZXhwIjoxODY2OTkyMTAzfQ.Zco4fIZzi24CwjzK9UNmAK4zQ5CCXczrHS7gTkNCy5E" 
+        alt="Logo 2 CLICKS SNEAKERS" 
+        className="w-12 h-12 object-contain"
+        referrerPolicy="no-referrer"
+      />
+      <span className="text-brand-dark font-accent font-bold text-xl hidden md:block uppercase">2 CLICKS SNEAKERS</span>
     </div>
     
-    <div className="hidden md:flex items-center gap-8 text-brand-dark/70 font-medium">
-      <a href="#sobre" className="hover:text-brand-blue transition-colors">Sobre</a>
-      <a href="#planos" className="hover:text-brand-blue transition-colors">Planos</a>
+    <div className="hidden md:flex items-center gap-8 text-brand-dark/70 font-medium uppercase tracking-wider text-sm">
+      <a href="#sobre" className="hover:text-brand-blue transition-colors">Sobre Nós</a>
+      <a href="#planos" className="hover:text-brand-blue transition-colors">Pacotes</a>
       <a href="#unidades" className="hover:text-brand-blue transition-colors">Unidades</a>
     </div>
     
@@ -94,10 +99,11 @@ const Hero = () => {
                 <span className="text-brand-dark/60 text-sm font-medium">Tecnologia profissional • Cuidado especializado</span>
               </div>
               
-              <h1 className="text-5xl md:text-7xl font-display font-bold tracking-tight text-brand-dark mb-6 leading-[1.1]">
+              <h1 className="text-5xl md:text-7xl font-display font-bold tracking-tight text-brand-dark mb-6 leading-[1.1] uppercase">
                 Seu tênis <span className="text-brand-blue">limpo</span>, <br />
                 higienizado e <br />
-                <span className="text-brand-blue">preservado</span>.
+                <span className="text-brand-blue">preservado</span> <br />
+                como novo.
               </h1>
               
               <p className="text-lg text-brand-dark/60 mb-10 max-w-xl font-sans leading-relaxed">
@@ -120,11 +126,11 @@ const Hero = () => {
               </div>
               
               <div className="flex flex-wrap gap-4">
-                <div className="bg-white p-4 rounded-2xl shadow-sm border border-gray-50 min-w-[160px]">
-                  <p className="text-xs text-brand-dark/40 font-bold uppercase tracking-wider mb-1">Street Clean</p>
+                <div className="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 min-w-[160px]">
+                  <p className="text-xs text-brand-dark/40 font-bold uppercase tracking-wider mb-1">Pacote Básico</p>
                   <p className="text-xl font-accent font-bold text-brand-dark">R$ 39,90</p>
                 </div>
-                <div className="bg-white p-4 rounded-2xl shadow-sm border border-gray-50 min-w-[160px]">
+                <div className="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 min-w-[160px]">
                   <p className="text-xs text-brand-dark/40 font-bold uppercase tracking-wider mb-1">Prazo Médio</p>
                   <p className="text-xl font-accent font-bold text-brand-dark">5 a 10 dias</p>
                 </div>
@@ -299,7 +305,7 @@ const Technology = () => {
   const features = [
     { icon: <Zap className="text-brand-blue" />, title: "Maquinário Profissional", desc: "Equipamentos específicos para cada tipo de material e fibra." },
     { icon: <ShieldCheck className="text-brand-blue" />, title: "Esterilização UV", desc: "Eliminação de 99.9% de fungos e bactérias causadores de odores." },
-    { icon: <Droplets className="text-brand-blue" />, title: "Processo Controlado", desc: "Uso de produtos biodegradáveis e técnicas que não agridem o calçado." },
+    { icon: <Droplets className="text-brand-blue" />, title: "Processo Controlado", desc: "Uso de produtos biodegradáveis e técnicas que não agridem os calçados." },
     { icon: <Sparkles className="text-brand-blue" />, title: "Finalização Manual", desc: "O toque final de quem entende de sneakers para um acabamento impecável." },
   ];
 
@@ -349,7 +355,8 @@ const Technology = () => {
 const Pricing = () => {
   const plans = [
     {
-      name: "STREET CLEAN",
+      tag: "Básico",
+      name: "PACOTE STREET CLEAN",
       price: "39,90",
       features: ["Neutralizador de odor e odorizador", "Limpeza detalhada externa"],
       period: "5 a 10 dias",
@@ -357,7 +364,8 @@ const Pricing = () => {
       royal: false
     },
     {
-      name: "HYPE CLEAN",
+      tag: "INTERMEDIÁRIO",
+      name: "PACOTE HYPE CLEAN",
       price: "59,90",
       features: ["Neutralizador de odor e odorizador", "Limpeza detalhada externa", "Limpeza detalhada interna"],
       period: "5 a 10 dias",
@@ -365,7 +373,8 @@ const Pricing = () => {
       royal: false
     },
     {
-      name: "PREMIUM DROP",
+      tag: "AVANÇADO",
+      name: "PACOTE PREMIUM DROP",
       price: "79,90",
       features: ["Neutralizador de odor e odorizador", "Limpeza detalhada externa", "Limpeza detalhada interna", "Impermeabilização / hidratação do couro"],
       period: "5 a 10 dias",
@@ -373,9 +382,10 @@ const Pricing = () => {
       royal: false
     },
     {
-      name: "ROYAL EDITION",
+      tag: "EXCLUSIVO",
+      name: "PACOTE ROYAL EDITION",
       price: "139,90",
-      features: ["Neutralizador de odor e odorizador", "Limpeza detalhada externa", "Limpeza detalhada interna", "Impermeabilização / hidratação do couro", "Protocolo técnico para tênis de grife ou edição limitada"],
+      features: ["Neutralizador de odor e odorizador", "Limpeza detalhada externa", "Limpeza detalhada interna", "Impermeabilização / hidratação do couro", "Protocolo técnico para tênis de grife, customizados ou edição limitada"],
       period: "5 a 10 dias",
       highlight: false,
       royal: true
@@ -385,7 +395,7 @@ const Pricing = () => {
   return (
     <section id="planos" className="py-24">
       <div className="container mx-auto px-6">
-        <SectionTitle title="Planos de Higienização" subtitle="Escolha o nível de cuidado ideal para o seu sneaker." />
+        <SectionTitle title="Pacotes de Higienização" subtitle="Escolha o nível de cuidado ideal para o seu sneaker." />
         
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {plans.map((plan, idx) => (
@@ -403,6 +413,14 @@ const Pricing = () => {
               viewport={{ once: true }}
               transition={{ delay: idx * 0.1 }}
             >
+              <div className="mb-4">
+                <span className={`text-[10px] font-black uppercase tracking-widest px-3 py-1 rounded-full ${
+                  plan.highlight ? 'bg-white text-brand-blue' : 'bg-brand-blue/20 text-brand-blue'
+                }`}>
+                  {plan.tag}
+                </span>
+              </div>
+
               {plan.highlight && (
                 <span className="absolute -top-4 left-1/2 -translate-x-1/2 bg-white text-brand-blue text-xs font-black px-4 py-1 rounded-full uppercase tracking-widest">
                   Mais Escolhido
@@ -467,9 +485,9 @@ const TurboClean = () => (
       <div className="flex flex-col md:flex-row items-center justify-between gap-8">
         <div>
           <h2 className="text-3xl font-accent font-bold text-white mb-2 flex items-center gap-3">
-            <Zap className="fill-white" /> Turbo Clean
+            <Zap className="fill-white" /> PACOTE TURBO CLEAN
           </h2>
-          <p className="text-white/80 text-lg">Precisa do seu tênis pra ontem? Conheça nossa entrega express.</p>
+          <p className="text-white/80 text-lg">Entregue em até 48 horas (taxa adicional ao pacote escolhido).</p>
         </div>
         
         <div className="flex flex-col sm:flex-row gap-4">
@@ -505,7 +523,7 @@ const Restorations = () => {
     { name: "Revitalização tecido", price: "34,90" },
     { name: "Pintura cabedal", price: "59,90" },
     { name: "Pintura camurça", price: "49,90" },
-    { name: "Pintura midsole", price: "49,90" },
+    { name: "PINTURA MIDSOLE", price: "49,90" },
     { name: "Retoque pintura", price: "29,90" },
   ];
 
@@ -605,15 +623,16 @@ const FAQ = () => {
   const [openIdx, setOpenIdx] = useState<number | null>(null);
 
   const faqs = [
-    { q: "Quanto tempo demora o processo de limpeza?", a: "Dependendo da demanda e do serviço contratado." },
+    { q: "Qual o prazo para ficar pronto?", a: "O prazo médio é de 5 a 10 dias, podendo variar conforme o plano escolhido e a demanda." },
     { q: "Como funciona o sistema de armários inteligentes?", a: "É super prático! Você vai até uma de nossas unidades, escolhe um armário disponível, coloca seu par, tranca a porta e deposita a chave no local indicado. Entre em contato pelo WhatsApp informando o número da porta que está utilizando. Nós cuidamos de tudo e te avisamos quando estiver pronto." },
-    { q: "Vocês limpam qualquer tipo de material?", a: "Sim! Somos especialistas em diversos materiais: couro, camurça, knit, mesh, tecidos especiais e até materiais sintéticos delicados." },
-    { q: "A limpeza remove 100% das manchas?", a: "Buscamos sempre o melhor resultado possível. No entanto, manchas muito antigas ou que já reagiram quimicamente com o material podem não sair totalmente, mas garantimos uma melhora significativa." },
-    { q: "O que é o processo de 'Unyellowing'?", a: "É o nosso tratamento químico especializado para branquear solados que ficaram amarelados devido à oxidação natural do tempo." },
-    { q: "Vocês fazem restauração de pintura?", a: "Sim! Realizamos repintura profissional utilizando tintas específicas para cada tipo de material, devolvendo a cor original ou personalizando conforme seu desejo." },
-    { q: "Como é feita a higienização interna?", a: "Utilizamos produtos bactericidas de alta performance e finalizamos com esterilização UV, eliminando 99,9% de fungos e bactérias causadores de odores." },
-    { q: "Qual o valor da limpeza básica?", a: "Nosso plano Street Clean começa em apenas R$ 39,90. Temos diversos planos para atender desde uma limpeza rápida até restaurações completas." },
-    { q: "Posso enviar fotos antes de levar o tênis?", a: "Com certeza! Você pode nos enviar fotos pelo WhatsApp para um pré-orçamento rápido e tirar todas as suas dúvidas antes de deixar o par." },
+    { q: "Vocês lavam qualquer tipo de tênis?", a: "Atendemos a maioria dos modelos, incluindo couro, camurça, knit, tecido e sintéticos. Tênis de grife ou edição limitada passam por avaliação prévia." },
+    { q: "Vocês removem qualquer tipo de mancha?", a: "Muitas manchas são removidas ou suavizadas significativamente. Porém, o resultado depende do tipo de sujeira, tempo da mancha e material do tênis." },
+    { q: "Tira amarelado de solado?", a: "Sim, realizamos tratamento específico para remoção de oxidação/amarelado, mediante avaliação." },
+    { q: "Qual a diferença entre Street, Hype, Premium Drop e Royal Edition?", a: "Cada plano possui níveis diferentes de cuidado, acabamento e benefícios adicionais. O Royal Edition é indicado para tênis de grife ou edição limitada." },
+    { q: "Vale a pena escolher o Premium Drop?", a: "É o plano mais escolhido por equilibrar custo-benefício e proteção adicional com impermeabilização/hidratação." },
+    { q: "Existe serviço mais rápido?", a: "Sim. Oferecemos o Turbo Clean (entrega express), mediante disponibilidade." },
+    { q: "Preciso agendar?", a: "Recomendamos envio de fotos pelo WhatsApp para avaliação antes da entrega." },
+    { q: "Posso enviar por motoboy?", a: "Sim, desde que combinado previamente pelo WhatsApp." },
     { q: "Onde ficam as unidades da 2 Clicks?", a: "Estamos localizados em Mogi das Cruzes, com unidades no Mogi Moderno e no Alto do Ipiranga, dentro das lavanderias 2 Clicks." }
   ];
 
@@ -759,7 +778,7 @@ const About = () => (
         <div className="bg-white p-8 md:p-12 rounded-[2rem] shadow-xl shadow-blue-500/5 border border-gray-100 flex flex-col justify-between">
           <div className="space-y-6 text-brand-dark/70 leading-relaxed text-lg">
             <p>
-              A <strong className="text-brand-dark">2 Clicks Sneakers</strong> é uma lavanderia especializada em limpeza e restauração de sneakers, criada para quem entende que um bom par merece mais do que uma simples lavagem.
+              A <strong className="text-brand-dark">2 CLICKS SNEAKERS</strong> é uma lavanderia especializada em limpeza e restauração de sneakers, criada para quem entende que um bom par merece mais do que uma simples lavagem.
             </p>
             <p>
               Unimos tecnologia de maquinário profissional, produtos específicos e um protocolo técnico cuidadosamente aplicado para tratar cada tênis com segurança e precisão, respeitando materiais como couro, camurça, knit e tecidos especiais.
@@ -897,11 +916,11 @@ const LaundrySection = () => (
         <div className="lg:w-1/2">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-blue/20 text-brand-blue border border-brand-blue/30 mb-6">
             <Shirt size={16} />
-            <span className="text-xs font-bold uppercase tracking-widest">Lavanderia 2 Clicks</span>
+            <span className="text-xs font-bold uppercase tracking-widest">2 CLICKS LAVANDERIA SELF SERVICE</span>
           </div>
           
           <h2 className="text-4xl md:text-6xl font-display font-bold mb-8 leading-tight">
-            Cuidado profissional para suas <span className="text-brand-blue">roupas e tecidos</span>
+            Cuidado profissional para suas <span className="text-brand-blue">roupas pessoais, cama, mesa e banho</span>
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
@@ -921,7 +940,7 @@ const LaundrySection = () => (
                 </div>
                 <div>
                   <h4 className="font-bold text-lg">Produtos Inclusos</h4>
-                  <p className="text-white/60 text-sm">Sabão e amaciante dosados automaticamente.</p>
+                  <p className="text-white/60 text-sm">Sabão, amaciante e tira manchas dosados automaticamente.</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
@@ -964,11 +983,11 @@ const LaundrySection = () => (
                 <h5 className="text-brand-blue font-bold uppercase tracking-widest text-xs mb-4">💰 Ciclos e Preços</h5>
                 <div className="space-y-3">
                   <div className="flex justify-between items-center border-b border-white/5 pb-2">
-                    <span className="text-sm">Um Sexto (Dia a dia)</span>
+                    <span className="text-sm">Um Sexto (Dia a dia) - 1 CESTO</span>
                     <span className="font-bold">R$ 16,00</span>
                   </div>
                   <div className="flex justify-between items-center">
-                    <span className="text-sm">Dois Sextos (Edredons)</span>
+                    <span className="text-sm">Dois Sextos (Edredons) - 2 CESTOS</span>
                     <span className="font-bold">R$ 34,00</span>
                   </div>
                 </div>
@@ -978,11 +997,11 @@ const LaundrySection = () => (
                 <div className="space-y-3">
                   <div className="flex items-center gap-2">
                     <Coins size={14} className="text-brand-blue" />
-                    <span className="text-sm text-white/80">10% de Cashback em cada ciclo</span>
+                    <span className="text-sm text-white/80 uppercase font-bold tracking-tighter">CASHBACK MENSAIS</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <Gift size={14} className="text-brand-blue" />
-                    <span className="text-sm text-white/80">Ciclo Grátis no mês do seu aniversário</span>
+                    <span className="text-sm text-white/80 uppercase font-bold tracking-tighter">PRESENTE EXCLUSIVO PARA ANIVERSARIANTES DO MÊS CADASTRADOS</span>
                   </div>
                 </div>
               </div>
@@ -1024,7 +1043,7 @@ const Footer = () => (
         </div>
         
         <p className="text-gray-500 text-sm">
-          © {new Date().getFullYear()} 2 Clicks Sneakers. Todos os direitos reservados.
+          © {new Date().getFullYear()} 2 CLICKS SNEAKERS. Todos os direitos reservados.
         </p>
       </div>
     </div>
